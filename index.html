@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Carefully sourced documentary scripts and scene-by-scene production kits for YouTube creators.">
+<meta name="theme-color" content="#111318">
+<title>Archive Signal Studio | Documentary Script Kits</title>
+<style>
+:root{--bg:#111318;--panel:#1b2028;--ink:#f3f0e9;--muted:#b3b7bf;--gold:#d8b574;--line:#343c48;--max:1080px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 84% 0,#292f39 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--gold)}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;background:#111318ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px);z-index:5}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:13px}.mark{border:1px solid var(--gold);color:var(--gold);border-radius:8px;padding:7px 9px;font-family:Georgia,serif}.navlinks{display:flex;gap:22px}.navlinks a{color:var(--muted);font-size:13px;text-decoration:none}
+.btn{display:inline-block;background:var(--gold);color:#171714;text-decoration:none;font-weight:750;padding:12px 18px;border-radius:5px;font-size:13px;border:1px solid var(--gold)}.btn.ghost{background:transparent;color:var(--ink);border-color:#69717c}
+.hero{padding:94px 0 78px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:750}.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:55px}.hero h1{font:500 clamp(42px,6.5vw,72px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:18px 0}.hero h1 em{color:var(--gold);font-style:normal}.hero p{color:var(--muted);font-size:18px;max-width:660px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.dossier{border:1px solid var(--line);background:linear-gradient(145deg,#242b35,#171b22);padding:28px;border-radius:9px;transform:rotate(1deg);box-shadow:0 25px 70px #0005}.dossier small{color:var(--gold);letter-spacing:.16em;text-transform:uppercase}.dossier h2{font:26px Georgia,serif;font-weight:400}.dossier p{font-size:14px}.lines{display:grid;gap:12px;margin:24px 0}.lines i{display:block;height:5px;border-radius:8px;background:#414b59}.lines i:nth-child(2){width:82%}.lines i:nth-child(3){width:67%}.stamp{display:inline-block;border:1px solid #806a47;color:var(--gold);padding:6px 9px;font:10px ui-monospace,monospace;letter-spacing:.12em}
+section{padding:68px 0;border-top:1px solid var(--line)}.section-head{max-width:660px;margin-bottom:30px}.section-head h2{font:400 clamp(31px,4vw,46px)/1.15 Georgia,serif;margin:10px 0}.section-head p,.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:23px}.card .num{color:var(--gold);font:11px ui-monospace,monospace;letter-spacing:.08em}.card h3{font:24px Georgia,serif;font-weight:400;margin:12px 0}.card p,.card li{color:var(--muted);font-size:14px}.card ul{padding-left:18px}.price{font:34px Georgia,serif;margin:12px 0}.price small{font:12px system-ui;color:var(--muted)}.featured{border-color:#92764a;background:linear-gradient(150deg,#272c32,#1b2028)}.note{font-size:12px;color:#979eaa;margin-top:20px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:26px}.steps{display:grid;gap:17px}.step{border-bottom:1px solid var(--line);padding-bottom:14px}.step b{color:var(--gold);font:12px ui-monospace,monospace}.step h3{font:22px Georgia,serif;font-weight:400;margin:4px 0}.step p{margin:0;color:var(--muted);font-size:14px}.standard{background:var(--panel);border-left:2px solid var(--gold);padding:26px;border-radius:0 8px 8px 0}.standard h3{font:25px Georgia,serif;font-weight:400;margin-top:0}.standard p{color:var(--muted);font-size:14px}
+.sample{display:grid;grid-template-columns:.7fr 1.3fr;gap:20px}.sample-art{min-height:250px;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;background:radial-gradient(circle,#3c4653,#15191f 68%)}.gear{border:2px solid var(--gold);border-radius:50%;width:145px;height:145px;display:grid;place-items:center;color:var(--gold);font:17px Georgia,serif;box-shadow:0 0 0 18px #d8b5740d,0 0 0 36px #d8b57408}.sample-copy{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:8px}.sample-copy h3{font:25px Georgia,serif;font-weight:400}.sample-copy p{color:var(--muted);font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:linear-gradient(140deg,#252c35,#171b21);border:1px solid #49515e;border-radius:10px;padding:28px}.contact h2{font:39px/1.1 Georgia,serif;font-weight:400}.contact p{color:var(--muted);font-size:14px}.form{display:grid;gap:11px}.form input,.form textarea,.form select{width:100%;padding:12px;background:#11151b;border:1px solid #46505d;border-radius:5px;color:var(--ink);font:14px system-ui}.form textarea{min-height:90px}.form small{color:#a4abb5;font-size:11px}.form button{cursor:pointer}
+footer{padding:30px 0 42px;color:#8d95a0;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:780px){.hero-grid,.split,.sample,.contact{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:65px 0}.dossier{max-width:440px}.contact{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">A/S</span><span>Archive Signal<br><span style="font-size:9px;color:#aeb3bb;letter-spacing:.2em">DOCUMENTARY STUDIO</span></span></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="#services">Services</a><a href="#method">Method</a><a href="#sample">Sample</a><a href="#pricing">Pricing</a></nav>
+<a class="btn" href="#contact">Start a project ↗</a>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Research-first storytelling for YouTube</div>
+<h1>Turn the strange, the lost and the overlooked into <em>stories worth watching.</em></h1>
+<p>Archive Signal Studio creates carefully sourced documentary scripts and scene-by-scene production kits for creators covering forgotten history, mysteries, lost expeditions and extraordinary discoveries.</p>
+<div class="actions"><a class="btn" href="#pricing">Explore script kits →</a><a class="btn ghost" href="#sample">Read a sample</a></div>
+<p class="note">Clear sourcing. Strong narrative structure. No invented evidence or guaranteed-view claims.</p>
+</div><aside class="dossier"><small>Research dossier · AS / 001</small><h2>The story behind the evidence.</h2><p class="muted">A documentary package built to move from first question to final voice-over.</p><div class="lines"><i></i><i></i><i></i></div><span class="stamp">SOURCE CHECKED · STORY READY</span></aside></div></div>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we make</div><h2>More than a script. A production-ready story plan.</h2><p>Research, writing and scene direction designed to help independent creators turn a strong topic into a clear documentary episode.</p></div>
+<div class="cards">
+<article class="card"><div class="num">01 / STORY BLUEPRINT</div><h3>Find the angle.</h3><p>A focused story question, three opening hooks, an episode structure and a shortlist of useful sources.</p></article>
+<article class="card"><div class="num">02 / DOCUMENTARY SCRIPT KIT</div><h3>Build the episode.</h3><p>A voice-over script with source notes, scene-by-scene visual direction and publishing metadata.</p></article>
+<article class="card"><div class="num">03 / MONTHLY SCRIPT DESK</div><h3>Publish consistently.</h3><p>A recurring workflow for channels that need a dependable research and writing partner.</p></article>
+</div></div></section>
+<section id="method"><div class="wrap split"><div><div class="section-head"><div class="eyebrow">The method</div><h2>Every claim should have somewhere to go.</h2><p>AI can speed up drafting and organisation. It does not replace source checking, editorial judgment or human review.</p></div>
+<div class="steps">
+<div class="step"><b>01</b><h3>Choose the story question</h3><p>Confirm the audience, episode length, tone and central question before writing.</p></div>
+<div class="step"><b>02</b><h3>Research and structure</h3><p>Prioritise primary records, museums, academic research and reputable reporting. Keep uncertainty visible.</p></div>
+<div class="step"><b>03</b><h3>Write for the ear</h3><p>Use a clear hook, purposeful transitions, evidence-led reveals and a satisfying close.</p></div>
+<div class="step"><b>04</b><h3>Deliver the production kit</h3><p>Receive the script, source notes, scene plan and agreed metadata in an editable document.</p></div>
+</div></div><aside class="standard"><h3>Our editorial standard</h3><p>Suspense should come from the story—not from pretending speculation is fact.</p><p><strong>Evidence:</strong> material claims are paired with traceable sources.</p><p><strong>Uncertainty:</strong> disputed or unknown points are labelled clearly.</p><p><strong>Originality:</strong> no copied scripts or fabricated quotations.</p><p><strong>Transparency:</strong> AI-assisted drafts are reviewed before delivery.</p></aside></div></section>
+<section id="sample"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio sample · 001</div><h2>A machine from the ancient world. A question that survived the centuries.</h2><p>An original demonstration sample—not a paid client project or a claim of previous client results.</p></div>
+<div class="sample"><div class="sample-art"><div class="gear">150–100 BC</div></div><div class="sample-copy"><div class="eyebrow">Historical technology</div><h3>The Antikythera Mechanism: The Ancient Calculator Recovered from the Sea</h3><p>A corroded object recovered from an ancient shipwreck became recognised as a sophisticated geared astronomical calculator. The sample separates established functions from disputed details and uses source notes to show what the surviving evidence supports.</p><a href="sample-script.md">Read the sample script and source notes ↗</a></div></div></div></section>
+<section id="pricing"><div class="wrap"><div class="section-head"><div class="eyebrow">Simple starting prices</div><h2>Start with one story. Build a reliable series.</h2><p>Introductory pilot prices for the first three paid projects. Scope and deadlines are agreed before work begins.</p></div>
+<div class="cards">
+<article class="card"><div class="num">SINGLE PROJECT</div><h3>Story Blueprint</h3><div class="price">$19 <small>USD</small></div><p>Angle, three hooks, episode outline and a shortlist of useful sources.</p></article>
+<article class="card featured"><div class="num">PILOT OFFER · FIRST 3 PROJECTS</div><h3>Documentary Script Kit</h3><div class="price">$49 <small>USD</small></div><p>1,200–1,500-word voice-over script, source notes, scene plan, three titles, description and one revision.</p></article>
+<article class="card"><div class="num">RECURRING</div><h3>Monthly Script Desk</h3><div class="price">$220 <small>USD / month</small></div><p>Four agreed episode kits, delivered one at a time with a consistent channel voice.</p></article>
+</div><p class="note">These are proposed test prices, not a promise of earnings. Processing and marketplace fees may apply. No package guarantees views, subscribers or revenue.</p></div></section>
+<section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Before we begin</div><h2>Useful details, clearly stated.</h2></div><div class="cards">
+<article class="card"><h3>Do you produce the finished video?</h3><p>No. The current offer covers research, scriptwriting and a scene-by-scene production plan. Editing, voice-over recording and licensed footage are separate services.</p></article>
+<article class="card"><h3>Do you guarantee facts are correct?</h3><p>We aim for careful, traceable research and flag uncertainty. Clients should review the final script and specialist claims before publication.</p></article>
+<article class="card"><h3>How does payment work?</h3><p>Marketplace orders use marketplace checkout. Direct projects begin only after scope, deadline and payment terms are agreed and a verified payment method is available.</p></article>
+</div></div></section>
+<section id="contact"><div class="wrap contact"><div><div class="eyebrow">Start with a topic</div><h2>What story should your audience hear next?</h2><p>Send your channel link, proposed topic, target video length and preferred deadline. We will confirm fit and scope before any paid work begins.</p><p>Prefer email? <a href="mailto:arinzejessy2@gmail.com">arinzejessy2@gmail.com</a>.</p><p class="note">The form prepares an email draft on your device. It does not store or transmit entries to a server.</p></div>
+<form class="form" id="enquiryForm"><input id="name" placeholder="Your name" required><input id="channel" type="url" placeholder="Your YouTube channel URL" required><input id="topic" placeholder="Proposed documentary topic" required><select id="package"><option>Documentary Script Kit</option><option>Story Blueprint</option><option>Monthly Script Desk</option><option>Not sure yet</option></select><textarea id="details" placeholder="Video length, audience, tone and deadline"></textarea><button class="btn" type="submit">Prepare project enquiry ↗</button><small id="formNote">This form opens a pre-filled email draft. It does not store your details.</small></form></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Archive Signal Studio · Independent documentary writing service</span><span>Evidence-led storytelling. No guaranteed outcomes.</span></div></footer>
+<script>
+const CONTACT_EMAIL="arinzejessy2@gmail.com";
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("enquiryForm").addEventListener("submit",function(event){
+event.preventDefault();
+const values=["Name: "+document.getElementById("name").value,"Channel: "+document.getElementById("channel").value,"Topic: "+document.getElementById("topic").value,"Package: "+document.getElementById("package").value,"Details: "+document.getElementById("details").value].join("\n\n");
+window.location.href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Archive Signal Studio project enquiry")+"&body="+encodeURIComponent(values);
+});
+</script>
+</body></html>
